@@ -4,95 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vy Nguyen</title>
-<meta name="description" content="Vy Nguyen, Reporting and BI Lead: a timeline of work and education.">
+<meta name="description" content="Vy Nguyen, Reporting and BI Lead in Manchester: projects and links.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2729%27 fill=%27%23f2c230%27 stroke=%27%23161412%27 stroke-width=%275%27/%3E%3Ctext x=%2732%27 y=%2741%27 text-anchor=%27middle%27 font-family=%27Arial Black,sans-serif%27 font-size=%2724%27 fill=%27%23161412%27%3EVN%3C/text%3E%3C/svg%3E">
-<style>
-/* Hallmark · shape: Long Document · genre: playful · theme: custom (grid paper, by request) · redesign: full
- * hero: Settled · nav: none · footer: a single ruled line · imagery: none · signature: a horizontal year chart where each bar is as long as the role or degree
- * axes: light/display-heavy/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, no pictures; the bars on grid paper carry the page */
-/* Hallmark · waive 79 · the chart starts right under the name · the linter reads only the header as hero, and the first rows sit above the fold */
-/* Hallmark · waive 64 · mono dates and places under each row title · the grid-paper style the user picked sets its small labels in Space Mono, matching the year axis */
-:root {
-  color-scheme: light;
-  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
-  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms;
-  --gutter: 64px;
-  --color-paper: oklch(93% 0.018 85); --color-paper-2: oklch(90% 0.02 85); --color-grid: oklch(85% 0.02 85);
-  --color-ink: oklch(18% 0.01 60); --color-ink-2: oklch(26% 0.01 60);
-  --color-accent: oklch(63% 0.19 38); --color-accent-2: oklch(84% 0.15 88); --color-focus: oklch(55% 0.2 38);
-  --font-display: "Archivo Black", ui-sans-serif, system-ui, sans-serif; --font-body: "Space Grotesk", ui-sans-serif, system-ui, sans-serif; --font-mono: "Space Mono", ui-monospace, monospace;
-  --line: 3px; --shadow-hard: 4px 4px 0 var(--color-ink); --radius: 6px;
-}
-*, *::before, *::after { box-sizing: border-box; }
-html, body { overflow-x: clip; }
-body { margin: 0; font: 400 var(--text-md)/1.5 var(--font-body); color: var(--color-ink-2); background-color: var(--color-paper); background-image: linear-gradient(var(--color-grid) 1px, transparent 1px), linear-gradient(90deg, var(--color-grid) 1px, transparent 1px); background-size: var(--space-lg) var(--space-lg); }
-:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
-h1, h2, p { margin: 0; }
-h1, h2 { font-family: var(--font-display); font-weight: 400; color: var(--color-ink); overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
-a { color: var(--color-ink); text-decoration-color: var(--color-accent); text-decoration-thickness: 2px; text-underline-offset: 0.18em; transition: color var(--dur-micro) var(--ease-out); }
-a:hover { color: var(--color-accent); }
-a:active { color: var(--color-ink-2); }
-.page { max-width: 1240px; margin-inline: auto; padding: var(--space-3xl) var(--gutter) var(--space-2xl); }
-.badge { display: inline-grid; place-items: center; width: 64px; height: 64px; margin-bottom: var(--space-lg); border-radius: 50%; background: var(--color-accent-2); border: var(--line) solid var(--color-ink); box-shadow: var(--shadow-hard); font: 400 var(--text-lg)/1 var(--font-display); color: var(--color-ink); }
-header h1 { font-size: var(--text-display-s); line-height: 1; }
-header p { margin-top: var(--space-md); font-size: var(--text-lead); }
-.chart { margin-top: var(--space-2xl); background: var(--color-paper); border: var(--line) solid var(--color-ink); border-radius: var(--radius); box-shadow: var(--shadow-hard); padding: var(--space-lg); }
-.years, .row { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); column-gap: var(--space-lg); }
-.years div { grid-column: 2; display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); font: 700 var(--text-xs)/1 var(--font-mono); color: var(--color-ink); padding-bottom: var(--space-xs); border-bottom: var(--line) solid var(--color-ink); }
-.rows { list-style: none; margin: 0; padding: 0; }
-.row { align-items: center; padding-block: var(--space-sm); border-bottom: 1px solid var(--color-grid); }
-.row:last-child { border-bottom: 0; }
-.label h2 { font-size: var(--text-sm); line-height: 1.25; }
-.label p { margin-top: var(--space-2xs); font: 400 var(--text-xs)/1.4 var(--font-mono); color: var(--color-ink-2); }
-.date { font-weight: 700; color: var(--color-ink); }
-.track { position: relative; height: 28px; background-image: linear-gradient(90deg, var(--color-grid) 1px, transparent 1px); background-size: calc(100% / 13) 100%; }
-.bar { position: absolute; top: 0; bottom: 0; left: calc(var(--start) / 156 * 100%); width: max(10px, calc(var(--len) / 156 * 100%)); border: var(--line) solid var(--color-ink); border-radius: var(--radius); box-shadow: var(--shadow-hard); transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
-.row--w .bar { background: var(--color-accent); }
-.row--e .bar { background: var(--color-accent-2); }
-.row:hover .bar { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--color-ink); }
-.key { display: flex; gap: var(--space-lg); margin-top: var(--space-lg); font: 400 var(--text-xs)/1 var(--font-mono); }
-.key span::before { content: ""; display: inline-block; width: 14px; height: 14px; margin-right: var(--space-xs); vertical-align: -3px; border: 2px solid var(--color-ink); border-radius: 3px; }
-.key .w::before { background: var(--color-accent); } .key .e::before { background: var(--color-accent-2); }
-footer { margin-top: var(--space-3xl); padding-top: var(--space-lg); border-top: var(--line) solid var(--color-ink); font: 400 var(--text-sm)/1.4 var(--font-mono); }
-@media (max-width: 48rem) {
-  :root { --gutter: 16px; }
-  .years, .row { grid-template-columns: minmax(0, 1fr); }
-  .years div { grid-column: 1; font-size: 0.6875rem; }
-  .years div span:nth-child(even) { visibility: hidden; }
-  .track { margin-top: var(--space-xs); }
-}
-@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="page">
-  <header>
-    <span class="badge" aria-hidden="true">VN</span>
-    <h1>Vy Nguyen</h1>
-    <p>Reporting and BI Lead in Manchester. Work on <a href="https://github.com/vy-ngtk">GitHub</a> and <a href="https://www.linkedin.com/in/vy-ngtk/">LinkedIn</a>.</p>
-  </header>
-
-  <div class="chart">
-    <div class="years" aria-hidden="true"><div><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
-    <ol class="rows" aria-label="Education and work, oldest first">
-      <li class="row row--e"><div class="label"><h2>BBA International Business (2:1)</h2><p><span class="date">2014 to 2018</span><br>Vietnam National University (IU)</p></div><div class="track"><span class="bar" style="--start:0;--len:60"></span></div></li>
-      <li class="row row--e"><div class="label"><h2>Pre-Masters in Business, Economics, Accounting and Finance</h2><p><span class="date">2019</span><br>Durham University</p></div><div class="track"><span class="bar" style="--start:60;--len:12"></span></div></li>
-      <li class="row row--e"><div class="label"><h2>MSc Marketing (Distinction)</h2><p><span class="date">2019 to 2020</span><br>Durham University</p></div><div class="track"><span class="bar" style="--start:60;--len:24"></span></div></li>
-      <li class="row row--e"><div class="label"><h2>MSc Business Analytics (2:1)</h2><p><span class="date">2021 to 2022</span><br>Bayes Business School, London</p></div><div class="track"><span class="bar" style="--start:84;--len:24"></span></div></li>
-      <li class="row row--w"><div class="label"><h2>NLP Associate</h2><p><span class="date">Jul to Sep 2022</span><br>Bayes Business School and Rolls-Royce, London</p></div><div class="track"><span class="bar" style="--start:102;--len:3"></span></div></li>
-      <li class="row row--w"><div class="label"><h2>Senior Subscription Analyst</h2><p><span class="date">Sep 2022 to Sep 2024</span><br>THG Beauty, Manchester</p></div><div class="track"><span class="bar" style="--start:104;--len:25"></span></div></li>
-      <li class="row row--w"><div class="label"><h2>Commercial Analytics Manager</h2><p><span class="date">Oct 2024 to Aug 2026</span><br>THG Beauty, Manchester</p></div><div class="track"><span class="bar" style="--start:129;--len:23"></span></div></li>
-      <li class="row row--w"><div class="label"><h2>Reporting and BI Lead</h2><p><span class="date">Sep 2026 to now</span><br>THG PLC (Central), Manchester</p></div><div class="track"><span class="bar" style="--start:152;--len:4"></span></div></li>
-    </ol>
-    <p class="key"><span class="w">Work</span><span class="e">Education</span></p>
-  </div>
-
-  <footer><a href="https://github.com/vy-ngtk">github.com/vy-ngtk</a></footer>
+  <nav class="nav" aria-label="Main"><a href="./" aria-current="page">home</a><a href="now.html">now</a></nav>
+  <main class="home">
+    <header class="intro">
+      <div class="photo"><div class="avatar"><img src="profile.webp" alt="Vy Nguyen smiling in front of a rowan tree" width="813" height="1150"></div><p class="location"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="currentColor"/><circle cx="12" cy="10" r="2.6" fill="var(--color-paper)"/></svg><span class="visually-hidden">Based in </span>Manchester, UK</p></div>
+      <div>
+      <h1>Hello, I&rsquo;m Vy <span class="wave" aria-hidden="true">&#128075;</span></h1>
+      <ul class="bio">
+        <li>I lead analytics and core reporting, building dbt-style models in Dataform and the LookML semantic layer in Looker that teams report from.</li>
+        <li>Before that I spent four years in e-commerce analytics, working on pricing, promotions, margin and customer value.</li>
+        <li>I hold an MSc in Business Analytics from Bayes Business School (City, University of London) and an MSc in Marketing from Durham University.</li>
+        <li>Away from data, I love travelling. I also binge dramas and films, listen to music, read, go to the gym, take photos and design things, and sometimes paint.</li>
+      </ul>
+      <div class="links"><a class="btn" href="https://github.com/vy-ngtk">GitHub</a><a class="btn" href="https://www.linkedin.com/in/vy-ngtk/">LinkedIn</a><a class="btn" href="VyNguyen_Resume.pdf" target="_blank" rel="noopener">My Resume</a><a class="btn" href="now.html">My timeline</a></div>
+      </div>
+    </header>
+    <section class="skills" aria-labelledby="toolkit">
+      <h2 id="toolkit">My toolkit</h2>
+      <ul class="chips"><li>SQL</li><li>BigQuery</li><li>SQL Server</li><li>Looker (LookML)</li><li>GCP Dataform</li><li>dbt</li><li>Google Cloud Platform</li><li>Tableau</li><li>Google Analytics</li><li>Python</li><li>Pandas</li><li>scikit-learn</li><li>R</li><li>Excel</li><li>PowerPoint</li><li>Git</li><li>PostgreSQL</li><li>MongoDB</li><li>SPSS</li></ul>
+    </section>
+    <section class="skills" aria-labelledby="good-at">
+      <h2 id="good-at">How I work with data</h2>
+      <ul class="chips"><li>A/B and significance testing</li><li>Pricing analysis</li><li>Churn analysis</li><li>Cohort and retention analysis</li><li>Lifecycle analysis</li><li>Segmentation</li><li>Forecasting</li><li>Time series analysis</li><li>Predictive modelling</li><li>Regression</li><li>Statistical analysis</li><li>Exploratory data analysis</li><li>Root cause analysis</li><li>Machine learning</li><li>KPI reporting</li><li>Data visualisation</li><li>Data storytelling</li></ul>
+    </section>
+    <section class="travels" aria-labelledby="travels">
+      <div class="travels-head"><h2 id="travels">Snapshots from my travels</h2><div class="travels-nav"><button type="button" class="btn" data-dir="-1">Previous</button><button type="button" class="btn" data-dir="1">Next</button></div></div>
+      <ul class="strip" tabindex="0" aria-label="Travel photos, scroll sideways"><li><figure><div class="frame"><img src="travel/koenigssee.webp" alt="St. Bartholomew&rsquo;s Church on the lake shore below snowy mountains" width="900" height="1200" loading="lazy"></div><figcaption>K&ouml;nigssee, Germany</figcaption></figure></li><li><figure><div class="frame"><img src="travel/hallstatt.webp" alt="Hallstatt village lights reflected in the lake at dusk" width="949" height="708" loading="lazy"></div><figcaption>Hallstatt, Austria</figcaption></figure></li><li><figure><div class="frame"><img src="travel/hallstatt-lake.webp" alt="A fishing boat on a still lake below grey mountains" width="531" height="704" loading="lazy"></div><figcaption>Hallstatt, Austria</figcaption></figure></li><li><figure><div class="frame"><img src="travel/llandudno.webp" alt="A curved limestone quarry on a grassy headland above the sea" width="1178" height="828" loading="lazy"></div><figcaption>Llandudno, Wales</figcaption></figure></li><li><figure><div class="frame"><img src="travel/tossa.webp" alt="Rocky coastline and a seaside promenade leading to an old walled town" width="820" height="1148" loading="lazy"></div><figcaption>Tossa de Mar, Spain</figcaption></figure></li><li><figure><div class="frame"><img src="travel/newcastle.webp" alt="The Tyne Bridge over the river at golden hour, with the Sage building behind" width="1200" height="893" loading="lazy"></div><figcaption>Newcastle, UK</figcaption></figure></li></ul>
+    </section>
+  </main>
+  <dialog class="lightbox" aria-label="Photo"><form method="dialog"><button class="btn">Close</button></form><p></p></dialog>
+<script>{const d=document.querySelector(".lightbox"),di=new Image(),dp=d.querySelector("p");dp.before(di);document.querySelectorAll(".frame img").forEach(i=>{const b=document.createElement("button");b.type="button";b.className="zoom";b.setAttribute("aria-label","Enlarge photo: "+i.alt);i.replaceWith(b);b.append(i);b.onclick=()=>{di.src=i.src;di.alt=i.alt;dp.textContent=i.closest("figure").querySelector("figcaption").textContent;d.showModal()}});d.onclick=e=>{if(e.target===d)d.close()};document.addEventListener("contextmenu",e=>{if(e.target.closest(".frame, .lightbox")&&e.target.tagName==="IMG")e.preventDefault()});document.addEventListener("dragstart",e=>{if(e.target.closest(".frame, .lightbox"))e.preventDefault()})}</script>
+  <script>document.querySelectorAll(".travels-nav button").forEach(b=>b.onclick=()=>{const s=document.querySelector(".strip"),xs=[...s.children].map(li=>li.offsetLeft-s.offsetLeft),i=xs.findIndex(x=>x>=s.scrollLeft-2),n=Math.max(0,Math.min(xs.length-1,i+ +b.dataset.dir));s.scrollTo({left:xs[n],behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});</script>
 </div>
 </body>
 </html>
