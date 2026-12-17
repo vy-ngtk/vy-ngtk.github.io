@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vy Nguyen</title>
+<style>
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; color: #1d1d1f; background: #fafafa; }
+  h1 { margin-bottom: 0; }
+  header p { margin-top: .25rem; color: #555; }
+  nav a { margin-right: 1rem; }
+  a { color: #0b5cad; }
+  .project { border-top: 1px solid #ddd; padding: 1.25rem 0; }
+  .project h3 { margin: 0 0 .25rem; }
+  .tags { font-size: .85rem; color: #555; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #eee; background: #161616; }
+    header p, .tags { color: #aaa; }
+    a { color: #6cb4ff; }
+    .project { border-color: #333; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vy Nguyen</h1>
+  <p>I build tools for tracking and analyzing investment data.</p>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="https://github.com/vy-ngtk">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <h2 id="projects">Projects</h2>
+
+  <article class="project">
+    <h3>Portfolio dashboard</h3>
+    <p>A dashboard that pulls my holdings from CSV exports and shows allocation, gains and losses per position, and performance over time.</p>
+    <p class="tags">HTML, JavaScript, CSV data</p>
+  </article>
+
+  <!-- To add a project, copy this block:
+  <article class="project">
+    <h3>Project name</h3>
+    <p>What it does and what problem it solves, in one or two sentences.</p>
+    <p class="tags">Tools used</p>
+    <p><a href="https://github.com/vy-ngtk/REPO">Code</a> · <a href="LIVE-URL">Live demo</a></p>
+  </article>
+  -->
+</main>
+</body>
+</html>
