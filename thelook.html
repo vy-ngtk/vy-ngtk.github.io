@@ -150,7 +150,11 @@
 <p>29 tests check primary and foreign keys, allowed values, value ranges and the grain of each mart. A custom test checks that net revenue never exceeds gross revenue. Every pull request runs <code>dbt build</code> in a throwaway BigQuery dataset through GitHub Actions, then drops it.</p>
 
 <h2>What I would add next</h2>
-<p>A Looker dashboard on top of the pricing marts, freshness checks on a regularly loaded source, and net revenue and margin defined in the dbt Semantic Layer.</p>
+<ul>
+<li><strong>A Looker semantic layer on the marts:</strong> LookML views for the fact table and both dimensions, joined in one explore, with net revenue, margin and return rate defined once as measures. dbt owns the tables, and Looker owns the business definitions.</li>
+<li><strong>Pricing aggregation in Looker:</strong> the category-by-month and price-band summaries rebuilt as Looker aggregate tables, so dashboards read small pre-aggregated tables and ad-hoc questions fall back to the fact table. Then a comparison with keeping them as dbt marts.</li>
+<li><strong>Freshness checks</strong> on a regularly loaded source.</li>
+</ul>
 </main>
 </div>
 </body>
