@@ -152,7 +152,7 @@
 <h2>What I would add next</h2>
 <ul>
 <li><strong>A Looker semantic layer on the marts:</strong> LookML views for the fact table and both dimensions, joined in one explore, with net revenue, margin and return rate defined once as measures. dbt owns the tables, and Looker owns the business definitions.</li>
-<li><strong>Pricing aggregation in Looker:</strong> the category-by-month and price-band summaries rebuilt as Looker aggregate tables, so dashboards read small pre-aggregated tables and ad-hoc questions fall back to the fact table. Then a comparison with keeping them as dbt marts.</li>
+<li><strong>Choosing where the gold layer sits:</strong> the pricing summaries could stay as dbt marts in the warehouse, or move into Looker as aggregate tables over the fact table. Warehouse marts can be reused by any tool and are tested in CI. Looker aggregates keep definitions in one place. Which is right depends on how a team defines its gold layer and who uses it, so I'd build both and compare them.</li>
 <li><strong>Freshness checks</strong> on a regularly loaded source.</li>
 </ul>
 </main>
