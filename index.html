@@ -4,50 +4,120 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vy Nguyen</title>
+<meta name="description" content="Vy Nguyen, Data Analyst with a marketing background: a timeline of work experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  body { font: 17px/1.6 system-ui, sans-serif; max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; color: #1d1d1f; background: #fafafa; }
-  h1 { margin-bottom: 0; }
-  header p { margin-top: .25rem; color: #555; }
-  nav a { margin-right: 1rem; }
-  a { color: #0b5cad; }
-  .project { border-top: 1px solid #ddd; padding: 1.25rem 0; }
-  .project h3 { margin: 0 0 .25rem; }
-  .tags { font-size: .85rem; color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { color: #eee; background: #161616; }
-    header p, .tags { color: #aaa; }
-    a { color: #6cb4ff; }
-    .project { border-color: #333; }
-  }
+/* Hallmark · shape: Long Document · genre: modern-minimal · theme: Dusk (by request) · redesign: full
+ * hero: Settled · nav: none · footer: a single ruled line · imagery: none · signature: a vertical timeline spaced by the months between roles · dusk: fog/periwinkle-apricot/glass
+ * axes: dark/grotesk-sans/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, no photograph of the hour; the timeline on slate carries the page */
+/* Hallmark · waive 79 · the timeline fills the first screen below the name · the linter reads only the header as hero, and the Oct 2018 card sits above the fold */
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(72% 0.15 27); --color-success: oklch(76% 0.13 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(17.5% 0.014 268); --color-paper-2: oklch(21% 0.016 268); --color-paper-3: oklch(25% 0.017 268);
+  --color-ink: oklch(96% 0.006 75); --color-ink-2: oklch(85% 0.010 262); --color-muted: oklch(70% 0.016 262);
+  --color-rule: oklch(30% 0.016 266); --color-light: oklch(100% 0 0); --color-shade: oklch(10% 0.022 268);
+  --color-accent: oklch(77% 0.10 274); --color-accent-ink: oklch(19% 0.035 274); --color-accent-hi: oklch(84% 0.085 274);
+  --color-accent-deep: oklch(44% 0.13 274); --color-accent-soft: oklch(91% 0.038 274); --color-focus: oklch(80% 0.10 274);
+  --color-accent-2: oklch(83% 0.095 62); --color-dusk: oklch(70% 0.12 330);
+  --color-day-ink: oklch(22% 0.022 268); --color-day-muted: oklch(38% 0.022 266); --color-fog: oklch(94% 0.012 70);
+  --color-well: oklch(95.5% 0.008 75); --color-well-2: oklch(92% 0.010 75); --color-well-ink: oklch(21% 0.016 268); --color-well-muted: oklch(47% 0.016 265); --color-well-rule: oklch(87.5% 0.009 75); --color-card: oklch(99.5% 0.003 75);
+  --glass: oklch(22% 0.018 268 / 0.58); --glass-blur: 22px;
+  --glass-hi: inset 0 1px 0 oklch(100% 0 0 / 0.10), inset 0 0 0 1px oklch(100% 0 0 / 0.06);
+  --shadow-card: 0 1px 0 oklch(100% 0 0 / 0.06) inset, 0 40px 80px -32px oklch(8% 0.02 268 / 0.7);
+  --font-display: "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif; --font-body: "Wix Madefor Text", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 18px; --radius-inner: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --tracking-display: -0.022em; --display-weight: 500;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: natural con=4 vib=6 */
+[data-slot] > img { filter: contrast(1.04) saturate(1.03); }
+body { color: var(--color-ink-2); }
+.page { max-width: 880px; margin-inline: auto; padding: var(--space-3xl) var(--gutter) var(--space-2xl); }
+header h1 { font-size: var(--text-display-s); color: var(--color-ink); line-height: 1.05; }
+header p { margin-top: var(--space-md); font-size: var(--text-lead); color: var(--color-muted); }
+header a { color: var(--color-ink); text-decoration-color: var(--color-accent); transition: text-decoration-thickness var(--dur-micro) var(--ease-out); }
+header a:hover { text-decoration-thickness: 2px; }
+header a:active { color: var(--color-accent); }
+.timeline { position: relative; list-style: none; margin: var(--space-3xl) 0 0; padding: 0; }
+.timeline::before { content: ""; position: absolute; top: 12px; bottom: 12px; left: 50%; width: 2px; translate: -1px 0; background: linear-gradient(to bottom, var(--color-accent), var(--color-accent-deep)); }
+.timeline li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr); align-items: start; margin-top: calc(var(--months) * var(--space-md)); }
+.timeline li:first-child { margin-top: 0; }
+.timeline li::before { content: ""; grid-column: 2; justify-self: center; margin-top: var(--space-lg); width: 14px; height: 14px; border-radius: 50%; background: var(--color-accent); box-shadow: 0 0 0 5px var(--color-paper), 0 0 0 6px var(--color-accent-deep); position: relative; z-index: 1; }
+.date { grid-row: 1; padding-top: var(--space-md); font: 500 var(--text-xl)/1.2 var(--font-display); color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.card { grid-row: 1; padding: var(--space-lg); background: var(--glass); border-radius: var(--radius-card); box-shadow: var(--glass-hi), var(--shadow-card); }
+.card h2 { font-size: var(--text-title); color: var(--color-ink); max-width: none; }
+.card p { margin-top: var(--space-2xs); color: var(--color-muted); }
+.timeline li:nth-child(odd) .date { grid-column: 1; text-align: right; }
+.timeline li:nth-child(odd) .card { grid-column: 3; }
+.timeline li:nth-child(even) .date { grid-column: 3; }
+.timeline li:nth-child(even) .card { grid-column: 1; }
+.gap { position: absolute; left: calc(50% + 16px); top: calc(var(--months) * var(--space-xs) * -1); translate: 0 -50%; font-size: var(--text-sm); color: var(--color-muted); }
+.note { margin-top: var(--space-2xl); font-size: var(--text-sm); color: var(--color-muted); text-align: center; }
+footer { margin-top: var(--space-3xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+footer a { color: var(--color-ink-2); }
+footer a:hover { color: var(--color-ink); }
+footer a:active { color: var(--color-accent); }
+@media (max-width: 40rem) {
+  .timeline::before { left: 7px; }
+  .timeline li { grid-template-columns: 16px minmax(0, 1fr); column-gap: var(--space-md); }
+  .timeline li::before { grid-column: 1; grid-row: 1 / span 2; margin-top: var(--space-xs); }
+  .timeline li:nth-child(n) .date { grid-column: 2; grid-row: 1; text-align: left; padding-top: 0; }
+  .timeline li:nth-child(n) .card { grid-column: 2; grid-row: 2; margin-top: var(--space-sm); }
+  .gap { left: 32px; }
+}
 </style>
 </head>
 <body>
-<header>
-  <h1>Vy Nguyen</h1>
-  <p>I build tools for tracking and analyzing investment data.</p>
-  <nav>
-    <a href="#projects">Projects</a>
-    <a href="https://github.com/vy-ngtk">GitHub</a>
-  </nav>
-</header>
+<div class="page">
+  <header>
+    <h1>Vy Nguyen</h1>
+    <p>Data Analyst, from a marketing background. Code on <a href="https://github.com/vy-ngtk">GitHub</a>.</p>
+  </header>
 
-<main>
-  <h2 id="projects">Projects</h2>
+  <ol class="timeline" aria-label="Work experience, newest first">
+    <li style="--months: 0"><time class="date" datetime="2018-10">Oct 2018</time><div class="card"><h2>Digital Marketing Executive</h2><p>FTV Fashion Trading Limited Company</p></div></li>
+    <li style="--months: 13"><span class="gap">13 months earlier</span><time class="date" datetime="2017-09">Sep 2017</time><div class="card"><h2>Marketing Executive</h2><p>Thientu Agricultural Limited Company</p></div></li>
+    <li style="--months: 2"><time class="date" datetime="2017-07">Jul 2017</time><div class="card"><h2>Sales Consultant Intern</h2><p>London Sales Vietnam Joint Stock Company</p></div></li>
+  </ol>
+  <p class="note">Spacing follows the months between each start date.</p>
 
-  <article class="project">
-    <h3>Portfolio dashboard</h3>
-    <p>A dashboard that pulls my holdings from CSV exports and shows allocation, gains and losses per position, and performance over time.</p>
-    <p class="tags">HTML, JavaScript, CSV data</p>
-  </article>
-
-  <!-- To add a project, copy this block:
-  <article class="project">
-    <h3>Project name</h3>
-    <p>What it does and what problem it solves, in one or two sentences.</p>
-    <p class="tags">Tools used</p>
-    <p><a href="https://github.com/vy-ngtk/REPO">Code</a> · <a href="LIVE-URL">Live demo</a></p>
-  </article>
-  -->
-</main>
+  <footer><a href="https://github.com/vy-ngtk">github.com/vy-ngtk</a></footer>
+</div>
 </body>
 </html>
