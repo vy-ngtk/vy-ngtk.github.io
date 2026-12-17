@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>thelook-analytics · Vy Nguyen</title>
+<meta name="description" content="thelook-analytics: a dbt and BigQuery project by Vy Nguyen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2729%27 fill=%27%23f2c230%27 stroke=%27%23161412%27 stroke-width=%275%27/%3E%3Ctext x=%2732%27 y=%2741%27 text-anchor=%27middle%27 font-family=%27Arial Black,sans-serif%27 font-size=%2724%27 fill=%27%23161412%27%3EVN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <nav class="nav" aria-label="Main"><a href="./">home</a><a href="now.html">now</a><a href="projects.html" aria-current="page">my projects</a></nav>
+  <main class="case">
+    <h1>thelook-analytics</h1>
+    <p class="lede">A dbt project on BigQuery that turns raw e-commerce data into tested models for commercial and pricing analysis.</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/vy-ngtk/thelook-analytics">View the code on GitHub</a>
+    </div>
+
+    <h2>Why I built it</h2>
+    <p>Most of my job is building the reporting layer that commercial teams run on. That work lives behind a company login, so this project shows the same approach in public, on Google's <code>thelook_ecommerce</code> sample data for a fictional clothing shop.</p>
+
+    <h2>How the models are layered</h2>
+    <ul>
+      <li><strong>Staging:</strong> one view per source table, renamed and typed, with personal data dropped.</li>
+      <li><strong>Intermediate:</strong> order items joined to product and order details, with margin and discount worked out once.</li>
+      <li><strong>Core marts:</strong> an order-item fact table loaded incrementally, plus product and customer dimensions.</li>
+      <li><strong>Pricing marts:</strong> category by month, and performance by price band, ready for a BI tool.</li>
+    </ul>
+
+    <h2>Decisions I made</h2>
+    <ul>
+      <li>The fact table re-merges the last three days on each run, because returns and cancellations arrive after the order.</li>
+      <li>Tables are partitioned by month. Daily partitions would be tiny at this data size.</li>
+      <li>Price bands live in the product dimension, so every report bands products the same way.</li>
+      <li>Personal data is removed at staging, so it cannot reach a mart.</li>
+    </ul>
+
+    <h2>Testing and CI</h2>
+    <p>29 tests check primary and foreign keys, allowed values, value ranges and the grain of each mart. A custom test checks that net revenue never exceeds gross revenue. Every pull request runs <code>dbt build</code> in a throwaway BigQuery dataset through GitHub Actions, then drops it.</p>
+
+    <h2>What I would add next</h2>
+    <p>A Looker dashboard on top of the pricing marts, freshness checks on a regularly loaded source, and net revenue and margin defined in the dbt Semantic Layer.</p>
+  </main>
+</div>
+</body>
+</html>
